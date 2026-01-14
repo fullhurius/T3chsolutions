@@ -1,0 +1,76 @@
+{
+  "noticias": [
+    {
+      "id": 1,
+      "title": "Nuevas Tendencias en Desarrollo Web 2025",
+      "excerpt": "Descubre las últimas tecnologías y frameworks que están revolucionando el desarrollo web este año, incluyendo Web Components, Progressive Web Apps y las nuevas funcionalidades de CSS.",
+      "content": "El desarrollo web evoluciona constantemente, y 2025 ha traído consigo innovaciones extraordinarias. Los Web Components se han consolidado como una tecnología fundamental, permitiendo la creación de elementos reutilizables que funcionan en cualquier framework. Las Progressive Web Apps (PWA) han alcanzado una madurez impresionante, ofreciendo experiencias casi nativas en el navegador. Las nuevas características de CSS como Container Queries y el selector :has() están cambiando la forma en que diseñamos interfaces responsivas. La adopción de TypeScript sigue creciendo exponencialmente, proporcionando tipado estático y mejor experiencia de desarrollo. Los frameworks como React Server Components y Astro están redefiniendo la arquitectura de aplicaciones web modernas.",
+      "date": "2025-01-15",
+      "author": "María García",
+      "category": "Desarrollo Web",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=500&fit=crop",
+      "tags": ["web", "tecnología", "frontend", "tendencias"],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Inteligencia Artificial en el Desarrollo Mobile",
+      "excerpt": "Cómo la IA está transformando la manera en que desarrollamos aplicaciones móviles, desde la automatización de código hasta la personalización de interfaces de usuario.",
+      "content": "La inteligencia artificial ha revolucionado el desarrollo de aplicaciones móviles. Los desarrolladores ahora pueden aprovechar herramientas de IA para generar código automáticamente, optimizar la experiencia del usuario mediante análisis predictivo y crear interfaces que se adaptan dinámicamente al comportamiento del usuario. Machine Learning on-device permite ejecutar modelos de IA directamente en dispositivos móviles sin necesidad de conexión a internet. Las APIs de reconocimiento de voz e imagen han mejorado significativamente, permitiendo crear experiencias más naturales e intuitivas. ChatGPT y modelos similares se están integrando en aplicaciones móviles para proporcionar asistentes virtuales más inteligentes.",
+      "date": "2025-01-12",
+      "author": "Carlos Rodríguez",
+      "category": "Mobile",
+      "image": "https://images.unsplash.com/photo-1555421689-491a97ff2040?w=800&h=500&fit=crop",
+      "tags": ["IA", "mobile", "apps", "innovación"],
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "Cloud Computing: El Futuro es Ahora",
+      "excerpt": "Las ventajas de migrar tu infraestructura a la nube y las mejores prácticas para una transición exitosa. Análisis completo de las principales plataformas cloud.",
+      "content": "La migración a la nube ya no es una opción, sino una necesidad para las empresas que buscan escalabilidad, seguridad y eficiencia. Amazon Web Services, Microsoft Azure y Google Cloud Platform ofrecen soluciones robustas que permiten a las empresas centrarse en su core business mientras delegan la infraestructura a expertos. La adopción de arquitecturas serverless está reduciendo costos operativos significativamente. Los contenedores con Kubernetes se han convertido en el estándar de facto para despliegue de aplicaciones. La computación edge está acercando el procesamiento a los usuarios finales, reduciendo latencia y mejorando la experiencia. Las soluciones multi-cloud están ganando tracción para evitar el vendor lock-in.",
+      "date": "2025-01-10",
+      "author": "Ana Martínez",
+      "category": "Cloud",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop",
+      "tags": ["cloud", "infraestructura", "AWS", "Azure"],
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Seguridad en Aplicaciones Web: Guía Completa",
+      "excerpt": "Protege tus aplicaciones web contra las amenazas más comunes. Técnicas avanzadas de seguridad y mejores prácticas para desarrolladores.",
+      "content": "La seguridad en aplicaciones web es más crítica que nunca. Con el aumento de ciberataques, es fundamental implementar medidas de protección robustas desde el diseño inicial. Esta guía cubre desde validación de entrada hasta autenticación de dos factores. OWASP Top 10 sigue siendo la referencia esencial para identificar vulnerabilidades comunes. La implementación de Content Security Policy (CSP) previene ataques XSS. La autenticación OAuth 2.0 y OpenID Connect proporcionan métodos seguros de inicio de sesión. Zero Trust Architecture está redefiniendo cómo pensamos sobre seguridad perimetral. El cifrado end-to-end protege los datos en tránsito y en reposo.",
+      "date": "2025-01-08",
+      "author": "Roberto Jiménez",
+      "category": "Seguridad",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=500&fit=crop",
+      "tags": ["seguridad", "web", "ciberseguridad", "protección"],
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "UX/UI Design: Creando Experiencias Memorables",
+      "excerpt": "Principios fundamentales del diseño de experiencia de usuario y cómo aplicarlos para crear interfaces que los usuarios amen usar.",
+      "content": "El diseño UX/UI es el puente entre la tecnología y las personas. Un buen diseño no solo es estéticamente agradable, sino que también es funcional, accesible e intuitivo. Exploramos las últimas tendencias en diseño de interfaces y experiencia de usuario. Design Systems están estandarizando componentes y patrones de diseño. La accesibilidad (WCAG 2.1) no es opcional, es fundamental. Micro-interacciones mejoran el feedback y la satisfacción del usuario. El diseño mobile-first sigue siendo crucial en un mundo dominado por smartphones. La investigación con usuarios reales previene errores costosos de diseño.",
+      "date": "2025-01-05",
+      "author": "Elena Vásquez",
+      "category": "Diseño",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=500&fit=crop",
+      "tags": ["UX", "UI", "diseño", "experiencia"],
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "DevOps: Automatización y Eficiencia",
+      "excerpt": "Implementa prácticas DevOps para acelerar el desarrollo y mejorar la calidad del software. Herramientas y metodologías esenciales.",
+      "content": "DevOps ha transformado la forma en que desarrollamos y desplegamos software. La integración continua, el despliegue continuo y la automatización de procesos permiten a los equipos entregar valor de manera más rápida y confiable. GitOps está revolucionando el despliegue de aplicaciones usando Git como fuente de verdad. Infrastructure as Code (IaC) con Terraform y CloudFormation automatiza la provisión de recursos. Los pipelines de CI/CD con GitHub Actions, GitLab CI o Jenkins aceleran el time-to-market. La observabilidad con Prometheus, Grafana y ELK Stack proporciona visibilidad completa del sistema. La cultura DevOps fomenta la colaboración entre equipos de desarrollo y operaciones.",
+      "date": "2025-01-03",
+      "author": "David López",
+      "category": "DevOps",
+      "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=800&h=500&fit=crop",
+      "tags": ["DevOps", "automatización", "CI/CD", "desarrollo"],
+      "featured": true
+    }
+  ]
+}

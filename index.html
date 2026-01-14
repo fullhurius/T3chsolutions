@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSolutions - Soluciones Tecnológicas Innovadoras</title>
+    <meta name="description" content="Transformamos ideas en realidad digital con las últimas tecnologías. Desarrollo web, apps móviles y soluciones cloud.">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJz48dGV4dCB5PScuOWVtJyBmb250LXNpemU9JzkwJz7imqE8L3RleHQ+PC9zdmc+">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> TechSolutions</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="views/galeria.html">Galería</a></li>
+                <li><a href="views/presupuesto.html">Presupuesto</a></li>
+                <li><a href="views/contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Soluciones Tecnológicas Innovadoras</h1>
+                <p>Transformamos ideas en realidad digital con las últimas tecnologías</p>
+                <a href="views/presupuesto.html" class="btn">Solicitar Presupuesto</a>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios -->
+        <section class="section">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Creamos sitios web modernos y responsivos que destacan en el mercado digital con las últimas tecnologías como React, Vue y Next.js.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>Apps Móviles</h3>
+                    <p>Desarrollamos aplicaciones móviles nativas e híbridas para iOS y Android con interfaces intuitivas usando React Native y Flutter.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Implementamos soluciones en la nube escalables y seguras con AWS, Azure y Google Cloud para optimizar tu infraestructura.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Noticias -->
+        <section class="news-section">
+            <div class="news-container">
+                <h2>Últimas Noticias</h2>
+                <div class="news-grid" id="news-container">
+                    <!-- Las noticias se cargarán aquí desde JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Nosotros -->
+        <section class="section">
+            <h2>Sobre Nosotros</h2>
+            <div class="about-content">
+                <p>
+                    Con más de 10 años de experiencia en el sector tecnológico, TechSolutions se ha consolidado 
+                    como líder en innovación digital. Nuestro equipo de expertos está comprometido con ofrecer 
+                    soluciones de alta calidad que impulsen el crecimiento de nuestros clientes.
+                </p>
+                <p>
+                    Nos especializamos en crear experiencias digitales únicas que combinan diseño atractivo, 
+                    funcionalidad robusta y las mejores prácticas de desarrollo para garantizar el éxito de cada proyecto.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                <div class="footer-info">
+                    <p><strong>Dirección:</strong> Calle Tecnología 123, 28935 Móstoles, Madrid</p>
+                    <p><strong>Teléfono:</strong> <a href="tel:+34911234567" style="color: var(--primary-neon); text-decoration: none;">+34 91 123 45 67</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@techsolutions.es" style="color: var(--primary-neon); text-decoration: none;">info@techsolutions.es</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechSolutions. Todos los derechos reservados. 
+                   <a href="#" class="footer-link">Aviso Legal</a> | 
+                   <a href="#" class="footer-link">Política de Privacidad</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/news.js"></script>
+</body>
+</html>

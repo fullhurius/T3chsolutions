@@ -1,0 +1,447 @@
+/* ===========================
+   ESTILOS RESPONSIVOS
+   =========================== */
+
+/* Ocultar menú hamburguesa por defecto en desktop */
+.menu-toggle {
+    display: none;
+    background: var(--primary-neon);
+    border: none;
+    color: var(--dark-bg);
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px var(--glow-color);
+}
+
+.menu-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px var(--glow-color);
+}
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1024px) {
+    .nav-container {
+        padding: 0 1rem;
+    }
+    
+    .section {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .news-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    
+    .budget-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Móviles y pantallas pequeñas */
+@media (max-width: 768px) {
+    /* Mostrar menú hamburguesa en móviles */
+    .menu-toggle {
+        display: block;
+    }
+    
+    .nav-container {
+        position: relative;
+    }
+    
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(10, 14, 39, 0.98);
+        flex-direction: column;
+        gap: 0;
+        padding: 1rem 0;
+        display: none;
+        backdrop-filter: blur(10px);
+        border-top: 2px solid var(--primary-neon);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        z-index: 999;
+    }
+    
+    .nav-links.active {
+        display: flex;
+        animation: slideDown 0.3s ease;
+    }
+    
+    .nav-links li {
+        width: 100%;
+        border-bottom: 1px solid rgba(0, 255, 65, 0.1);
+    }
+    
+    .nav-links li:last-child {
+        border-bottom: none;
+    }
+    
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 1rem 2rem;
+        text-align: center;
+        border-radius: 0;
+    }
+    
+    /* Hero section */
+    .hero {
+        padding: 2rem 0;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Secciones */
+    .section {
+        padding: 2rem 1rem;
+    }
+    
+    .section h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    /* Grid de servicios */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .service-card {
+        padding: 1.5rem;
+    }
+    
+    .service-icon {
+        font-size: 2.5rem;
+    }
+    
+    /* Noticias */
+    .news-section {
+        padding: 2rem 0;
+    }
+    
+    .news-container {
+        padding: 0 1rem;
+    }
+    
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    /* Sobre nosotros */
+    .about-content p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 2rem 0 1rem;
+    }
+    
+    .footer-content {
+        padding: 0 1rem;
+    }
+    
+    .social-icons {
+        gap: 0.5rem;
+    }
+    
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        font-size: 1rem;
+    }
+    
+    .footer-info p {
+        font-size: 0.9rem;
+    }
+    
+    /* Presupuesto responsive */
+    .budget-form-section {
+        padding: 1rem;
+    }
+    
+    .form-group {
+        padding: 1rem;
+    }
+    
+    .form-group h3 {
+        font-size: 1rem;
+    }
+    
+    .presupuesto-display {
+        padding: 1rem;
+    }
+    
+    .presupuesto-amount {
+        font-size: 1.3rem;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+    
+    .extras-container {
+        gap: 0.5rem;
+    }
+    
+    .extra-item {
+        padding: 0.5rem;
+    }
+    
+    .info-card {
+        padding: 1rem;
+    }
+    
+    .process-steps {
+        gap: 0.75rem;
+    }
+    
+    /* Contacto responsive */
+    .contact-form-section {
+        padding: 1rem;
+    }
+    
+    .contact-intro h3 {
+        font-size: 1.1rem;
+    }
+    
+    .response-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .map-container {
+        padding: 1rem;
+    }
+    
+    .faq-question {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .faq-answer p {
+        padding: 0 1rem 1rem;
+    }
+    
+    /* Galería responsive */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-filters {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter-btn {
+        width: 200px;
+        text-align: center;
+    }
+    
+    .modal-body {
+        padding: 1rem;
+    }
+    
+    .modal-header h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Móviles muy pequeños */
+@media (max-width: 480px) {
+    .nav-container {
+        padding: 0 0.5rem;
+    }
+    
+    .logo {
+        font-size: 1.5rem;
+    }
+    
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero p {
+        font-size: 0.9rem;
+    }
+    
+    .section {
+        padding: 1.5rem 0.5rem;
+    }
+    
+    .section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .service-card {
+        padding: 1rem;
+    }
+    
+    .service-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .service-card p {
+        font-size: 0.9rem;
+    }
+    
+    .news-content {
+        padding: 1rem;
+    }
+    
+    .news-title {
+        font-size: 1.1rem;
+    }
+    
+    .news-excerpt {
+        font-size: 0.9rem;
+    }
+    
+    .about-content p {
+        font-size: 0.9rem;
+    }
+    
+    .social-icons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Animación para el menú móvil */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Pantallas muy grandes */
+@media (min-width: 1400px) {
+    .nav-container,
+    .section,
+    .news-container,
+    .footer-content {
+        max-width: 1400px;
+    }
+    
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.3rem;
+    }
+    
+    .section h2 {
+        font-size: 3rem;
+    }
+}
+
+/* Mejoras de accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Impresión */
+@media print {
+    nav {
+        display: none;
+    }
+    
+    .menu-toggle {
+        display: none;
+    }
+    
+    main {
+        margin-top: 0;
+    }
+    
+    .hero {
+        background: none;
+        color: black;
+    }
+    
+    .btn {
+        display: none;
+    }
+    
+    .service-card,
+    .news-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    footer {
+        background: none;
+        color: black;
+    }
+    
+    .social-icons {
+        display: none;
+    }
+}
+
+/* Estilos adicionales para visually-hidden */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

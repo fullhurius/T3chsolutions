@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSolutions - Galería</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+    <!-- Rutas ajustadas: subimos un nivel con ../ -->
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="../index.html" class="logo"><i class="fa-solid fa-bolt"></i> TechSolutions</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="galeria.html" class="active">Galería</a></li>
+                <li><a href="presupuesto.html">Presupuesto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Nuestros Proyectos</h1>
+                <p>Descubre algunos de nuestros trabajos más destacados en desarrollo web, móvil y cloud</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Portfolio de Proyectos</h2>
+                
+                <div class="gallery-controls" style="display:flex;gap:1rem;justify-content:center;margin-bottom:1rem;flex-wrap:wrap;">
+                    <input id="gallery-search" type="search" placeholder="Buscar proyecto, cliente o tecnología..." aria-label="Buscar proyectos" style="padding:0.6rem 1rem;border-radius:25px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--primary-neon);min-width:260px;">
+                    <select id="gallery-sort" aria-label="Ordenar proyectos" style="padding:0.6rem 1rem;border-radius:25px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--primary-neon);">
+                        <option value="default">Orden: Relevancia</option>
+                        <option value="featured">Destacados primero</option>
+                        <option value="alpha">A → Z</option>
+                        <option value="newest">Más recientes</option>
+                    </select>
+                    <div class="view-toggle" role="toolbar" aria-label="Cambiar vista" style="display:inline-flex;gap:0.5rem;align-items:center;">
+                        <span class="visually-hidden">Vista:</span>
+                        <button id="view-grid-btn" class="view-btn active" aria-pressed="true" title="Vista cuadrícula" aria-label="Vista cuadrícula"><i class="fa-solid fa-border-all"></i></button>
+                        <button id="view-list-btn" class="view-btn" aria-pressed="false" title="Vista lista" aria-label="Vista lista"><i class="fa-solid fa-list"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-filters" role="navigation" aria-label="Filtrar proyectos">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">Todos <span class="filter-count">(0)</span></button>
+                    <button class="filter-btn" data-filter="web" aria-pressed="false"><i class="fa-solid fa-globe"></i> Desarrollo Web <span class="filter-count">(0)</span></button>
+                    <button class="filter-btn" data-filter="mobile" aria-pressed="false"><i class="fa-solid fa-mobile-screen-button"></i> Apps Móviles <span class="filter-count">(0)</span></button>
+                    <button class="filter-btn" data-filter="cloud" aria-pressed="false"><i class="fa-solid fa-cloud"></i> Cloud Solutions <span class="filter-count">(0)</span></button>
+                </div>
+
+                <div class="gallery-grid" id="gallery-container">
+                    <!-- Los proyectos se cargarán dinámicamente -->
+                </div>
+            </div>
+        </section>
+
+        <div id="project-modal" class="project-modal">
+            <div class="modal-overlay" onclick="closeProjectModal()"></div>
+            <div class="modal-container">
+                <button class="modal-close" onclick="closeProjectModal()" aria-label="Cerrar modal">×</button>
+                <div class="modal-body">
+                    <!-- El contenido se cargará dinámicamente -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="social-icons">
+                    <a href="https://facebook.com" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://twitter.com" class="social-icon" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://linkedin.com" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://instagram.com" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+                <div class="footer-info">
+                    <p><strong>Dirección:</strong> Calle Tecnología 123, 28935 Móstoles, Madrid</p>
+                    <p><strong>Teléfono:</strong> <a href="tel:+34911234567" style="color:inherit;">+34 91 123 45 67</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@techsolutions.es" style="color:inherit;">info@techsolutions.es</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechSolutions. 
+                   <a href="#" class="footer-link">Aviso Legal</a> | 
+                   <a href="#" class="footer-link">Política de Privacidad</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts con rutas ajustadas -->
+    <script src="../js/main.js"></script>
+</body>
+</html>
